@@ -4,7 +4,9 @@ CMPS 570 Software Architecture final project. Architecture focus: **availability
 
 Search for cities, save favourites, and see the current weather and a 5-day forecast from the free [Open-Meteo](https://open-meteo.com/) API (no API key). When the network or the API fails, the app keeps showing the last forecast it received, together with the time it was fetched.
 
-**Live app:** _add your deployment link here_
+**Live app:** https://weather-alpha-ten-11.vercel.app/
+
+**Architecture decisions:** [docs/adr](docs/adr/README.md)
 
 ## Features
 
@@ -45,6 +47,8 @@ Add `?fault=<mode>` to the URL. Only the weather API calls are affected:
 You can also use Chrome DevTools → Network → **Offline** to cut the connection completely.
 
 ## Architecture
+
+The reasons behind each decision are recorded as Architecture Decision Records in [docs/adr](docs/adr/README.md).
 
 The app is a static Next.js single-page application with no server of its own. The code is organised in four layers, and each layer only depends on the ones below it.
 
